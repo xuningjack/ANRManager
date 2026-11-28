@@ -1,0 +1,23 @@
+[versions]
+agp = "9.0.1"
+compileSdk = "36"
+minSdk = "24"
+targetSdk = "36"
+androidxAnnotation = "1.9.1"
+androidxCoreKtx = "1.16.0"
+androidxAppcompat = "1.7.1"
+junit = "4.13.2"
+mockk = "1.14.5"
+kotlinxCoroutines = "1.10.2"
+
+[libraries]
+androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidxAnnotation" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidxCoreKtx" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "androidxAppcompat" }
+junit = { module = "junit:junit", version.ref = "junit" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }

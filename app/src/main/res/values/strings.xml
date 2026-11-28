@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">ANRManager</string>
+    <string name="demo_subtitle">Android 主线程卡顿与 ANR 实时监测演示台</string>
+    <string name="mode_looper">LOOPER 模式</string>
+    <string name="mode_frame">FRAME 高刷模式</string>
+    <string name="mode_watchdog">WATCHDOG 模式</string>
+    <string name="simulate_block_3s">模拟主线程卡顿 (3000ms)</string>
+    <string name="check_historical_anr">查询系统历史 ANR (API 30+)</string>
+    <string name="log_placeholder">点击上方按钮模拟主线程阻塞，捕获到的堆栈与耗时指标将实时显示在此处…</string>
 </resources>
